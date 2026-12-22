@@ -66,27 +66,21 @@ export interface SiteConfig {
 
 export const siteConfig: SiteConfig = {
   "referral": {
-    "name": "__REFERRAL_NAME__",
-    "phone": "__REFERRAL_PHONE__",
-    "url": ""
+    "name": "Excavation AJ. Lemay",
+    "phone": "819-817-0290",
+    "url": "excavationajlemay.com"
   },
   "niche": "excavation",
   "city": "Drummondville",
   "state": "QC",
   "domain": "drummondvilleexcavation.com",
-  "phone": "+1-XXX-XXX-XXXX",
-  "phoneDisplay": "(XXX) XXX-XXXX",
+  "phone": "+18198038415",
+  "phoneDisplay": "(819) 803-8415",
   "email": "info@drummondvilleexcavation.com",
   "address": "Drummondville, QC",
   "primaryLang": "fr",
   "secondaryLang": "en",
-  "heroImage": "/hero/main.png",
-  "serviceImages": [
-    "/hero/service-1.png",
-    "/hero/service-2.png",
-    "/hero/service-3.png",
-    "/hero/service-4.png"
-  ],
+  "serviceImages": [],
   "locationNames": [
     "Saint-Nicéphore",
     "Saint-Charles-de-Drummond",
