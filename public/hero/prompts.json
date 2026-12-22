@@ -1,0 +1,36 @@
+[
+  {
+    "filename": "main.png",
+    "size": "1536x1024",
+    "prompt": "Professional photograph of a mid-size hydraulic excavator digging a rectangular house foundation pit on a residential lot in rural Quebec, bucket lifting brown clay soil, dump truck waiting nearby, neat pile of excavated earth, operator seen only from a distance inside the cab, late afternoon natural light, shallow depth of field, no text, no logos, no watermarks",
+    "role": "hero"
+  },
+  {
+    "filename": "service-1.png",
+    "size": "1024x1024",
+    "prompt": "Photograph of an excavator bucket cutting clean vertical walls of a new basement excavation beside a wooden stake and string layout, levelled gravel bottom, residential lot with trees in the background, natural overcast light, shallow depth of field, no people in close-up, no text, no logos, no watermarks",
+    "role": "service",
+    "serviceTitle": "Excavation résidentielle et fondations"
+  },
+  {
+    "filename": "service-2.png",
+    "size": "1024x1024",
+    "prompt": "Photograph of an open trench along a concrete house foundation wall with a new perforated drain pipe laid on clean crushed stone and geotextile fabric, black waterproofing membrane on the wall, compact excavator parked at the edge, natural daylight, shallow depth of field, no faces, no text, no logos, no watermarks",
+    "role": "service",
+    "serviceTitle": "Drain français et imperméabilisation"
+  },
+  {
+    "filename": "service-3.png",
+    "size": "1024x1024",
+    "prompt": "Photograph of a concrete septic tank being lowered by an excavator into a freshly dug pit on a rural property, long straight trench with pipe bedding sand leading toward a house, grassy field around, soft morning light, no people in close-up, no text, no logos, no watermarks",
+    "role": "service",
+    "serviceTitle": "Installations septiques, aqueduc et égout"
+  },
+  {
+    "filename": "service-4.png",
+    "size": "1024x1024",
+    "prompt": "Photograph of a compact track loader spreading and grading crushed stone for a new residential driveway base, cleared lot with a pile of stumps at the edge, plate compactor resting on the gravel, warm evening light, shallow depth of field, no faces, no text, no logos, no watermarks",
+    "role": "service",
+    "serviceTitle": "Terrassement, déboisement, entrées et démolition"
+  }
+]
