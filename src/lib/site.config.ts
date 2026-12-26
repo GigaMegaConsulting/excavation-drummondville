@@ -80,7 +80,13 @@ export const siteConfig: SiteConfig = {
   "address": "Drummondville, QC",
   "primaryLang": "fr",
   "secondaryLang": "en",
-  "serviceImages": [],
+  "heroImage": "/hero/excavation-drummondville.webp",
+  "serviceImages": [
+    "/hero/residential-excavation-drummondville.webp",
+    "/hero/french-drain-foundation-drainage-drummondville.webp",
+    "/hero/septic-water-sewer-trenching-drummondville.webp",
+    "/hero/grading-clearing-driveways-demolition-drummondville.webp"
+  ],
   "locationNames": [
     "Saint-Nicéphore",
     "Saint-Charles-de-Drummond",
