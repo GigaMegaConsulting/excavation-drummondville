@@ -49,6 +49,7 @@ export interface SiteConfig {
   handoffTip?: { fr?: string; en?: string };
   niche: string;
   city: string;
+  geo?: { lat: number; lng: number };
   state: string;
   domain: string;
   phone: string;
@@ -72,6 +73,7 @@ export const siteConfig: SiteConfig = {
   },
   "niche": "excavation",
   "city": "Drummondville",
+  "geo": { "lat": 45.8803, "lng": -72.4843 },
   "state": "QC",
   "domain": "drummondvilleexcavation.com",
   "phone": "+18198038415",
